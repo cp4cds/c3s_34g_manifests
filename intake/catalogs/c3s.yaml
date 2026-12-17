@@ -57,7 +57,7 @@ sources:
   c3s-cmip6:
     args:
       # This latest catalog is still being tested.
-      urlpath: '{{ CATALOG_DIR }}/c3s-cmip6/c3s-cmip6_v20261211.csv.gz'
+      urlpath: '{{ CATALOG_DIR }}/c3s-cmip6/c3s-cmip6_v20261217.csv.gz'
       csv_kwargs:
         compression: gzip
         dtype:
