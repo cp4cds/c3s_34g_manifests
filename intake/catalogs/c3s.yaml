@@ -57,7 +57,7 @@ sources:
   c3s-cmip6:
     args:
       # This latest catalog is still being tested.
-      urlpath: '{{ CATALOG_DIR }}/c3s-cmip6/c3s-cmip6_v20261217.csv.gz'
+      urlpath: '{{ CATALOG_DIR }}/c3s-cmip6/c3s-cmip6_v20261218.csv.gz'
       csv_kwargs:
         compression: gzip
         dtype:
@@ -65,7 +65,7 @@ sources:
     description: c3s-cmip6 datasets
     driver: intake.source.csv.CSVSource
     metadata:
-      last_updated: '2026-12-17T17:08:01Z'
+      last_updated: '2026-12-18T09:12:39Z'
   c3s-cmip6-decadal:
     args:
       urlpath: '{{ CATALOG_DIR }}/c3s-cmip6-decadal/c3s-cmip6-decadal_v20231102.csv.gz'
